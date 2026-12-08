@@ -1,324 +1,226 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="Felipe de Castro is a Data Engineer specializing in Azure, Databricks, PySpark, medallion architecture, and production data pipelines."
-    />
-    <title>Felipe de Castro - Data Engineer</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101718">
+    <meta name="description" content="Felipe de Castro builds and supports data pipelines on Google Cloud and Azure using BigQuery, Databricks, SQL, and PySpark.">
+    <title>Felipe de Castro | Data Engineer</title>
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Felipe de Castro | Data Engineer">
+    <meta property="og:description" content="Felipe de Castro builds and supports data pipelines on Google Cloud and Azure using BigQuery, Databricks, SQL, and PySpark.">
+    <meta property="og:url" content="https://felipe-de-castro.github.io/">
+    <meta property="og:locale" content="en_US">
+    <link rel="canonical" href="https://felipe-de-castro.github.io/">
+    <link rel="alternate" hreflang="en" href="https://felipe-de-castro.github.io/">
+    <link rel="alternate" hreflang="pt-BR" href="https://felipe-de-castro.github.io/pt-br/">
+    <link rel="alternate" hreflang="x-default" href="https://felipe-de-castro.github.io/">
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./navigation.js" defer></script>
   </head>
-  <body>
-    <div class="site-shell">
-      <header class="site-header" aria-label="Main navigation">
-        <a class="brand" href="#home" aria-label="Felipe de Castro home">felipedecastro</a>
-        <nav class="nav-links" aria-label="Portfolio sections">
-          <a href="#about">About</a>
+  <body id="home">
+    <a class="skip" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-layout">
+        <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">fd<span>.</span></span><span>Felipe de Castro</span></a>
+        <nav class="main-nav" aria-label="Portfolio sections">
           <a href="#work">Projects</a>
-          <a href="#stack">Skills</a>
           <a href="#experience">Experience</a>
-          <a href="#credentials">Certifications</a>
-          <a href="#contact">Contact</a>
+          <a href="#stack">Skills</a>
+          <a href="#about">About</a>
         </nav>
-      </header>
+        <div class="header-actions">
+          <nav class="languages" aria-label="Language">
+            <a href="./index.html" hreflang="en" lang="en" aria-label="English" aria-current="page">EN</a>
+            <span aria-hidden="true">/</span>
+            <a href="./pt-br/index.html" hreflang="pt-BR" lang="pt-BR" aria-label="Português do Brasil">PT-BR</a>
+          </nav>
+          <a class="header-contact" href="#contact">Contact <span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </header>
 
-      <main>
-        <section class="hero" id="home">
-          <div class="hero-technical-bg" aria-hidden="true">
-            <span class="formula f1">f(x)=∫ e^x dx</span>
-            <span class="formula f2">Δ schema → bronze → silver → gold</span>
-            <span class="formula f3">y = Σ events / t</span>
-            <span class="formula f4">ADF → Lakeflow → Power BI</span>
-            <span class="formula f5">ρ = clean / raw</span>
-            <span class="diagram d1"></span>
-            <span class="diagram d2"></span>
-            <span class="diagram d3"></span>
+    <main id="main-content" tabindex="-1">
+      <section class="hero wrap" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <h1 id="hero-title">Felipe de Castro <span>Data Engineer</span></h1>
+          <p class="hero-summary">I build and support data pipelines on Google Cloud and Azure, using BigQuery, Databricks, and PySpark to turn raw data into datasets teams can trust.</p>
+          <div class="actions">
+            <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+            <a class="button button-secondary" href="./Profile.pdf" download>Download CV <span class="arrow" aria-hidden="true">↗</span></a>
           </div>
-          <div class="hero-copy reveal">
-            <p class="status-pill"><span></span> Available for data engineering roles</p>
-            <h1>Felipe de <span>Castro</span></h1>
-            <p class="handle">@lfelipedecastro</p>
-            <p class="hero-text">
-              Data Engineer building cloud data pipelines with Azure, Databricks,
-              PySpark, medallion architecture, and analytics-ready models for Power BI.
-            </p>
-            <div class="hero-actions" aria-label="Primary actions">
-              <a class="button primary" href="#work">View Work</a>
-              <a class="button secondary" href="mailto:felipe.de.castro.88@gmail.com">Get in Touch</a>
+          <p class="location">Vila Velha, Brazil</p>
+        </div>
+
+        <figure class="pipeline">
+          <figcaption class="pipeline-header">
+            <span class="pipeline-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span><strong>From source to insight</strong><small>Example architecture</small></span>
+          </figcaption>
+          <div class="pipeline-body">
+            <p class="flow-end">Raw data</p>
+            <ol class="flow">
+              <li><span class="flow-node" aria-hidden="true"></span><span class="flow-label">Ingest</span><span class="flow-tech">Azure Data Factory</span></li>
+              <li><span class="flow-node" aria-hidden="true"></span><span class="flow-label">Transform</span><span class="flow-tech">Databricks · PySpark</span></li>
+              <li><span class="flow-node" aria-hidden="true"></span><span class="flow-label">Serve</span><span class="flow-tech">SQL · Power BI</span></li>
+            </ol>
+            <p class="flow-end flow-output">Analytics-ready data</p>
+          </div>
+        </figure>
+      </section>
+
+      <section class="section wrap" id="work" aria-labelledby="work-title">
+        <div class="section-head"><h2 id="work-title">Selected work</h2><p>Production and project experience across ingestion, transformation, and analytics delivery.</p></div>
+        <div class="project-grid">
+          <article class="project project-feature">
+            <div class="project-copy">
+              <p class="eyebrow">Atvos · levva</p>
+              <h3>Medallion Architecture in BigQuery</h3>
+              <p class="project-desc">I develop and maintain the Raw, Bronze, Silver, and Gold layers for Atvos. I use SQL to build ETL/ELT transformations and business metrics, and Cloud Composer to orchestrate the pipelines.</p>
+              <ul class="tags">
+                  <li>Google Cloud</li>
+                  <li>BigQuery</li>
+                  <li>SQL</li>
+                  <li>Apache Airflow</li>
+                </ul>
             </div>
-          </div>
-
-          <a class="scroll-cue" href="#about" aria-label="Scroll to about section">scroll</a>
-        </section>
-
-        <section class="section two-column" id="about">
-          <div class="section-kicker">// about</div>
-          <div class="section-heading reveal">
-            <h2>Turning raw data into business-ready pipelines.</h2>
-            <p>
-              I work across ingestion, transformation, support, and analytics delivery,
-              with a practical eye for reliability in production cloud environments.
-            </p>
-          </div>
-
-          <div class="terminal-card reveal" aria-label="Terminal style profile">
-            <div class="terminal-bar">
-              <span></span><span></span><span></span>
-              <strong>terminal</strong>
+            <div class="lakehouse" aria-label="Medallion layers">
+              <ol><li><span aria-hidden="true"></span>Raw</li><li><span aria-hidden="true"></span>Bronze</li><li><span aria-hidden="true"></span>Silver</li><li><span aria-hidden="true"></span>Gold</li></ol>
             </div>
-            <pre><code>$ whoami
-&gt; felipe_de_castro
-
-$ cat skills.txt
-&gt; azure, databricks, pyspark,
-&gt; sql, power_bi, python
-
-$ echo $STATUS
-&gt; building reliable data platforms</code></pre>
-          </div>
-
-          <div class="about-copy reveal">
-            <p>
-              I am a Data Engineer based in Vila Velha, Brazil, with hands-on
-              experience in Azure, Databricks, PySpark, data lakes, and medallion
-              architecture. I build and support pipelines that move from raw ingestion
-              to modeled data that business teams can trust.
-            </p>
-            <p>
-              My earlier work in fraud prevention and chargeback analysis shaped the
-              way I investigate data: trace the pattern, validate the source, and make
-              the result useful for decision-making.
-            </p>
-            <div class="fact-grid" aria-label="Profile facts">
-              <div><strong>Vila Velha</strong><span>Espírito Santo, Brazil</span></div>
-              <div><strong>B2-C1 English</strong><span>6 years in Toronto</span></div>
-              <div><strong>Remote ready</strong><span>Open to hybrid or onsite</span></div>
-              <div><strong>Data stack</strong><span>Azure + Databricks</span></div>
-            </div>
-          </div>
-        </section>
-
-        <section class="section" id="work">
-          <div class="section-kicker">// work</div>
-          <div class="section-heading reveal">
-            <h2>Systems I build and support.</h2>
-            <p>Selected work themes from production and project experience.</p>
-          </div>
-
-          <div class="project-grid">
-            <article class="project-card reveal">
-              <p class="project-index">01</p>
-              <h3>Medallion Lakehouse Architecture</h3>
-              <p>
-                Created and maintained bronze, silver, and gold layers in Databricks
-                with PySpark transformations for clean, analytics-ready datasets.
-              </p>
-              <ul class="tag-list">
-                <li>Databricks</li>
-                <li>PySpark</li>
-                <li>Delta</li>
-                <li>Lakehouse</li>
-              </ul>
-            </article>
-            <article class="project-card reveal">
-              <p class="project-index">02</p>
+          </article>
+          <article class="project">
+            <div class="project-copy">
+              <p class="eyebrow">Ambev Tech · levva</p>
               <h3>Cloud Data Pipeline Operations</h3>
-              <p>
-                Monitored, troubleshot, and supported production pipelines in Azure,
-                including ADF runs, Databricks Lakeflow jobs, clusters, and deploy flows.
-              </p>
-              <ul class="tag-list">
-                <li>Azure</li>
-                <li>ADF</li>
-                <li>Lakeflow</li>
-                <li>DevOps</li>
-              </ul>
-            </article>
-            <article class="project-card reveal">
-              <p class="project-index">03</p>
+              <p class="project-desc">Monitored and troubleshot Azure Data Factory runs and Databricks Lakeflow jobs, including schema changes, cluster issues, and deployments.</p>
+              <ul class="tags">
+                  <li>Azure Data Factory</li>
+                  <li>Lakeflow</li>
+                  <li>Azure DevOps</li>
+                </ul>
+            </div>
+          </article>
+          <article class="project">
+            <div class="project-copy">
+              <p class="eyebrow">Ingestion</p>
               <h3>API Ingestion Automation</h3>
-              <p>
-                Automated data extraction through APIs using Python and Databricks
-                workflows, preparing reliable inputs for SQL workloads and BI models.
-              </p>
-              <ul class="tag-list">
-                <li>Python</li>
-                <li>APIs</li>
-                <li>Workflows</li>
-                <li>SQL</li>
-              </ul>
-            </article>
-            <article class="project-card reveal">
-              <p class="project-index">04</p>
+              <p class="project-desc">Automated API extraction with Python and Databricks workflows, preparing repeatable inputs for SQL workloads and BI models.</p>
+              <ul class="tags">
+                  <li>Python</li>
+                  <li>APIs</li>
+                  <li>Databricks</li>
+                  <li>SQL</li>
+                </ul>
+            </div>
+          </article>
+          <article class="project">
+            <div class="project-copy">
+              <p class="eyebrow">Analytics delivery</p>
               <h3>Business Intelligence Delivery</h3>
-              <p>
-                Built ETL flows, datamarts, and dashboards that connected processed
-                data to Power BI for fraud analytics and operational reporting.
-              </p>
-              <ul class="tag-list">
-                <li>Power BI</li>
-                <li>Pentaho</li>
-                <li>Oracle SQL</li>
-                <li>Pandas</li>
-              </ul>
-            </article>
-          </div>
-        </section>
-
-        <section class="section" id="stack">
-          <div class="section-kicker">// skills</div>
-          <div class="section-heading reveal">
-            <h2>Tech stack</h2>
-            <p>The tools I use to ship and sustain cloud data platforms.</p>
-          </div>
-
-          <div class="skill-layout">
-            <div class="skill-group reveal">
-              <h3>Data Engineering</h3>
-              <div class="skill-row"><span>Databricks</span><b style="--level: 92%"></b><em>92%</em></div>
-              <div class="skill-row"><span>PySpark</span><b style="--level: 88%"></b><em>88%</em></div>
-              <div class="skill-row"><span>Azure Data Factory</span><b style="--level: 84%"></b><em>84%</em></div>
-              <div class="skill-row"><span>SQL</span><b style="--level: 86%"></b><em>86%</em></div>
+              <p class="project-desc">Built ETL flows, datamarts, and Power BI dashboards for fraud analysis and operational reporting.</p>
+              <ul class="tags">
+                  <li>Power BI</li>
+                  <li>Pentaho</li>
+                  <li>Oracle SQL</li>
+                  <li>Pandas</li>
+                </ul>
             </div>
-            <div class="skill-group reveal">
-              <h3>Cloud & Operations</h3>
-              <div class="skill-row"><span>Azure</span><b style="--level: 86%"></b><em>86%</em></div>
-              <div class="skill-row"><span>Git / GitHub</span><b style="--level: 80%"></b><em>80%</em></div>
-              <div class="skill-row"><span>Azure DevOps</span><b style="--level: 76%"></b><em>76%</em></div>
-              <div class="skill-row"><span>Unity Catalog</span><b style="--level: 72%"></b><em>72%</em></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section wrap" id="experience" aria-labelledby="experience-title">
+        <div class="section-head"><h2 id="experience-title">Experience</h2><p>From fraud analysis to operating cloud data platforms in production.</p></div>
+        <ol class="timeline">
+          <li>
+            <p class="job-date">Oct 2025 – Present</p>
+            <div>
+              <h3>levva</h3>
+              <p class="job-role">Mid-level Data Engineer since July 2026</p>
+              <div class="job-projects">
+                <div>
+                  <h4>Atvos · Google Cloud and BigQuery</h4>
+                  <p class="job-description">Build and maintain BigQuery layers with SQL, develop Gold-layer business metrics, validate data and investigate discrepancies, and orchestrate workflows with Apache Airflow in Cloud Composer. Use Git and Azure DevOps Repos for version control.</p>
+                </div>
+                <div>
+                  <h4>Ambev Tech · Azure and Databricks</h4>
+                  <p class="job-description">Supported production pipelines in Azure Data Factory and Databricks Lakeflow. Maintained medallion layers, investigated job, cluster, schema evolution, and deployment failures, and helped manage data access with Unity Catalog.</p>
+                </div>
+              </div>
             </div>
-            <div class="skill-group reveal">
-              <h3>Analytics & Automation</h3>
-              <div class="skill-row"><span>Power BI</span><b style="--level: 82%"></b><em>82%</em></div>
-              <div class="skill-row"><span>Python</span><b style="--level: 86%"></b><em>86%</em></div>
-              <div class="skill-row"><span>Web Scraping</span><b style="--level: 78%"></b><em>78%</em></div>
-              <div class="skill-row"><span>Pentaho</span><b style="--level: 74%"></b><em>74%</em></div>
-            </div>
-          </div>
-        </section>
+          </li>
+          <li><p class="job-date">Aug 2024 – Sep 2025</p><div><h3>DEX | Datasource Expert</h3><p class="job-role">Data Engineer</p><p class="job-description">Built medallion layers in Databricks with PySpark, automated API ingestion, and delivered data marts and Power BI reports.</p></div></li>
+          <li><p class="job-date">Oct 2022 – Dec 2023</p><div><h3>Avista Cartões</h3><p class="job-role">Business Intelligence Analyst</p><p class="job-description">Developed ETL with Pentaho and Oracle SQL, built Power BI dashboards, and automated fraud reporting tasks with Python.</p></div></li>
+          <li><p class="job-date">Oct 2019 – Oct 2022</p><div><h3>PicPay</h3><p class="job-role">Fraud Prevention &amp; Chargeback Analyst</p><p class="job-description">Investigated fraud patterns and chargebacks in transaction and account data, providing insights for operational decisions.</p></div></li>
+        </ol>
+      </section>
 
-        <section class="section" id="experience">
-          <div class="section-kicker">// experience</div>
-          <div class="section-heading reveal">
-            <h2>Where I have worked.</h2>
-            <p>From fraud intelligence to production data platforms.</p>
-          </div>
+      <section class="section wrap" id="stack" aria-labelledby="stack-title">
+        <div class="section-head"><h2 id="stack-title">Technical skills</h2></div>
+        <div class="skill-grid">
+          <div><h3>Data engineering</h3><ul><li>BigQuery</li><li>Databricks</li><li>PySpark</li><li>Delta Lake</li><li>SQL</li><li>ETL/ELT</li></ul></div>
+          <div><h3>Cloud and operations</h3><ul><li>Google Cloud</li><li>Apache Airflow / Cloud Composer</li><li>Azure</li><li>Azure Data Factory</li><li>Lakeflow</li><li>Unity Catalog</li><li>Git and GitHub</li><li>Azure DevOps</li></ul></div>
+          <div><h3>Analytics and automation</h3><ul><li>Python</li><li>Power BI</li><li>Pentaho</li><li>Pandas</li><li>web scraping</li></ul></div>
+        </div>
+      </section>
 
-          <div class="timeline">
-            <article class="timeline-item reveal">
-              <time>Oct 2025 - Present</time>
-              <div>
-                <h3>levva</h3>
-                <p class="role">Data Engineer</p>
-                <p>
-                  Supporting Azure data platforms, troubleshooting ADF and Databricks
-                  Lakeflow pipelines, debugging schema evolution issues, and helping
-                  operate governance through Unity Catalog and access controls.
-                </p>
-                <ul class="tag-list"><li>Azure</li><li>ADF</li><li>Databricks</li><li>GitHub</li></ul>
-              </div>
-            </article>
-            <article class="timeline-item reveal">
-              <time>Aug 2024 - Present</time>
-              <div>
-                <h3>DEX | Datasource Expert</h3>
-                <p class="role">Data Engineer</p>
-                <p>
-                  Building medallion architecture in Databricks, implementing cloud
-                  pipelines, automating API ingestion, and delivering datamarts and
-                  Power BI visuals from processed data.
-                </p>
-                <ul class="tag-list"><li>PySpark</li><li>Azure</li><li>SQL</li><li>Power BI</li></ul>
-              </div>
-            </article>
-            <article class="timeline-item reveal">
-              <time>Oct 2022 - Dec 2023</time>
-              <div>
-                <h3>Avista Cartões</h3>
-                <p class="role">Business Intelligence Analyst</p>
-                <p>
-                  Developed ETL with Pentaho and SQL Developer, created Power BI
-                  dashboards, automated tasks with Python, and analyzed fraud data
-                  using SQL, Pandas, Selenium, Requests, and BeautifulSoup.
-                </p>
-                <ul class="tag-list"><li>Pentaho</li><li>Oracle SQL</li><li>Python</li><li>AWS S3</li></ul>
-              </div>
-            </article>
-            <article class="timeline-item reveal">
-              <time>Oct 2019 - Oct 2022</time>
-              <div>
-                <h3>PicPay</h3>
-                <p class="role">Fraud Prevention & Chargeback Analyst</p>
-                <p>
-                  Investigated fraud patterns, chargebacks, transactional data, and
-                  customer account issues, providing insights that supported loss
-                  reduction and business decisions.
-                </p>
-                <ul class="tag-list"><li>Fraud Analytics</li><li>SQL</li><li>Zendesk</li><li>Reports</li></ul>
-              </div>
-            </article>
+      <section class="section wrap about" id="about" aria-labelledby="about-title">
+        <div class="section-head"><h2 id="about-title">About me</h2></div>
+        <div class="about-body">
+          <div class="about-copy">
+            <p>I’m a data engineer based in Vila Velha, Espírito Santo. At levva, I work with Google Cloud and Azure across ingestion, transformation, production support, and analytics delivery.</p>
+            <p>My background in fraud prevention and chargeback analysis still shapes how I work. I trace patterns back to their source, check the data, and make the result useful to the people making decisions.</p>
           </div>
-        </section>
+          <div class="about-fact"><strong>Portuguese and English</strong><span>Six years in Toronto, Canada</span></div>
+        </div>
+      </section>
 
-        <section class="section credential-section" id="credentials">
-          <div class="section-kicker">// credentials</div>
-          <div class="section-heading reveal">
-            <h2>Certifications and education.</h2>
-            <p>Formal training layered onto hands-on platform work.</p>
+      <section class="section wrap" id="credentials" aria-labelledby="credentials-title">
+        <div class="section-head"><h2 id="credentials-title">Certifications &amp; education</h2></div>
+        <div class="credential-grid">
+          <div><h3>Certifications</h3>
+            <ul>
+              <li>Microsoft Certified: Azure Databricks Data Engineer Associate</li>
+              <li>Databricks Data Engineer Professional</li>
+              <li>Microsoft Certified: Azure Data Engineer Associate (DP-203)</li>
+              <li>Microsoft Certified: Azure Data Fundamentals (DP-900)</li>
+              <li>Databricks Lakehouse Fundamentals</li>
+              <li>Databricks Academy Accreditation: AI Agent Fundamentals</li>
+              <li>Databricks Academy Accreditation: Platform Administrator</li>
+              <li>Analyze Data with SQL Skill Path</li>
+            </ul>
           </div>
-          <div class="credential-grid">
-            <article class="credential-card reveal">
-              <h3>Certifications</h3>
-              <ul>
-                <li>Databricks Data Engineer Professional</li>
-                <li>Databricks Lakehouse Fundamentals</li>
-                <li>Microsoft Azure DP-203 Data Engineer Associate</li>
-                <li>Microsoft Azure DP-900 Data Fundamentals</li>
-                <li>Analyze Data with SQL Skill Path</li>
-              </ul>
-            </article>
-            <article class="credential-card reveal">
-              <h3>Education</h3>
-              <ul>
-                <li>Universidade Vila Velha - Associate's degree, Banco de Dados</li>
-                <li>Faculdade Novo Milênio - Bachelor's degree, Direito</li>
-                <li>Oakwood Collegiate Institute - Secondary School Certificate</li>
-              </ul>
-            </article>
+          <div><h3>Education</h3>
+            <ul>
+              <li>Universidade Vila Velha · Associate’s degree in database technology</li>
+              <li>Faculdade Novo Milênio · Bachelor’s degree in law</li>
+              <li>Oakwood Collegiate Institute · Secondary school certificate</li>
+            </ul>
           </div>
-        </section>
+        </div>
+      </section>
 
-        <section class="contact-section" id="contact">
-          <div class="section-kicker">// contact</div>
-          <div class="contact-inner reveal">
-            <h2>Let's build a reliable data platform.</h2>
-            <p>
-              Open to remote, hybrid, and onsite opportunities where Azure,
-              Databricks, and PySpark can turn raw information into trustworthy data products.
-            </p>
-            <div class="contact-actions">
-              <a class="button primary" href="mailto:felipe.de.castro.88@gmail.com">felipe.de.castro.88@gmail.com</a>
-              <a class="button secondary" href="https://www.linkedin.com/in/lfelipedecastro" target="_blank" rel="noreferrer">LinkedIn</a>
-              <a class="button secondary" href="Profile.pdf" target="_blank" rel="noreferrer">Download CV</a>
-            </div>
+      <section class="contact wrap" id="contact" aria-labelledby="contact-title">
+        <div class="contact-panel">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Let’s talk data engineering.</h2>
+          <p>I’m open to remote, hybrid, and on-site data engineering roles.</p>
+          <div class="actions">
+            <a class="button button-primary" href="mailto:felipe.de.castro.88@gmail.com">Email me <span class="arrow" aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="https://www.linkedin.com/in/lfelipedecastro/">LinkedIn <span class="arrow" aria-hidden="true">↗</span></a>
+            <a class="text-link" href="./Profile.pdf" download>Download CV <span class="arrow" aria-hidden="true">↗</span></a>
           </div>
-        </section>
-      </main>
+        </div>
+      </section>
+    </main>
 
-      <footer class="site-footer">
-        <p>© 2026 Felipe de Castro. All rights reserved.</p>
-        <a href="#home">Back to top</a>
-      </footer>
-    </div>
-
-    <script src="script.js"></script>
+    <footer class="site-footer wrap">
+      <p>© 2026 Felipe de Castro</p>
+      <div><a href="https://github.com/felipe-de-castro">GitHub <span class="arrow" aria-hidden="true">↗</span></a><a href="#home">Back to top <span aria-hidden="true">↑</span></a></div>
+    </footer>
   </body>
 </html>
